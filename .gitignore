@@ -1,0 +1,25 @@
+# Environments
+venv/
+.venv/
+env/
+.env
+
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+
+# Agent/AI metadata
+.agent/
+.planning/
+.system_generated/
+*.webp
+*.mp4
+
+# OS
+.DS_Store
+Thumbs.db
